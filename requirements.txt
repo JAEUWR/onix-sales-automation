@@ -1,0 +1,6 @@
+python-dotenv
+selenium
+gspread
+pandas
+oauth2client
+webdriver-manager
